@@ -18,6 +18,17 @@ npx expo start
 
 Add provider keys in the **CORTEX** tab (stored in Expo **SecureStore** — never committed).
 
+## Publish to GitHub (Windows)
+
+From PowerShell (interactive window so you can sign in):
+
+```powershell
+cd c:\Users\MT\Documents\kerek
+powershell -ExecutionPolicy Bypass -File .\scripts\publish-github.ps1
+```
+
+Optional repo name: `.\scripts\publish-github.ps1 my-repo-name`
+
 ## License
 
 MIT (add your preferred license if different).
